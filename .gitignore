@@ -1,0 +1,37 @@
+# Dependencies / build
+node_modules/
+dist/
+target/
+*.class
+.tools/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Runtime data
+uploads/
+backend/uploads/
+*.log
+
+# Environment and secrets
+.env
+.env.local
+application-local.yml
+backend/src/main/resources/application-local.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local scratch
+1.py
+
+# Test scratch files
+.tmp/
+
+# 之前截图里额外的临时脚本
+frontend/tests/ui-pages.mjs
+frontend/tests/capture-home.mjs
+.claude/

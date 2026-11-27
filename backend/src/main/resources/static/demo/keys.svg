@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f0ff"/><stop offset="1" stop-color="#edf7ff"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9dce7"/><stop offset="1" stop-color="#9ca2b6"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#565c78" flood-opacity=".23"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M0 445c170-100 280 110 465 10s235-80 335 0v145H0z" fill="#dfe4ff" opacity=".5"/>
+  <circle cx="150" cy="120" r="100" fill="#fff" opacity=".5"/>
+  <g transform="translate(230 105) rotate(12 170 200)" filter="url(#s)">
+    <circle cx="158" cy="70" r="54" fill="none" stroke="url(#metal)" stroke-width="18"/>
+    <circle cx="158" cy="70" r="26" fill="#eef1fb"/>
+    <path d="M158 124v190" stroke="url(#metal)" stroke-width="20" stroke-linecap="round"/>
+    <path d="M158 230h58v24h-58M158 270h44v22h-44M158 308h52v22h-52" fill="none" stroke="url(#metal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(40 160)">
+      <circle cx="55" cy="45" r="46" fill="#a7c8ed"/>
+      <path d="M22 45l12-13 9 11 12-18 17 21H22z" fill="#fff" opacity=".75"/>
+      <circle cx="41" cy="28" r="7" fill="#fff" opacity=".9"/>
+      <rect x="42" y="82" width="28" height="35" rx="10" fill="#d7e8fa"/>
+      <circle cx="56" cy="102" r="5" fill="#8297b1"/>
+    </g>
+    <text x="362" y="250" fill="#5b6480" font-family="Segoe UI, sans-serif" font-size="15" transform="rotate(-90 362 250)">FINDIT</text>
+  </g>
+  <g transform="translate(75 455)">
+    <rect width="180" height="46" rx="23" fill="#fff" opacity=".9"/>
+    <circle cx="26" cy="23" r="6" fill="#9ca2b6"/>
+    <text x="43" y="29" fill="#5d6688" font-family="Segoe UI, sans-serif" font-size="15">3 把钥匙</text>
+  </g>
+  <circle cx="660" cy="150" r="34" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>
+</svg>
