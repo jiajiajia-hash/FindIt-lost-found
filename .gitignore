@@ -1,3 +1,4 @@
+
 # Dependencies / build
 node_modules/
 dist/
@@ -35,3 +36,10 @@ Thumbs.db
 frontend/tests/ui-pages.mjs
 frontend/tests/capture-home.mjs
 .claude/
+
+# 根目录 .gitignore
+docs/*.md
+!docs/api.md
+!docs/database.md
+!docs/requirements.md
+!docs/screenshots/
